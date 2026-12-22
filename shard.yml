@@ -1,0 +1,10 @@
+name: ara3888
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Meeting Wins Diary — local diary of barriers and wins in accessible meetings with a timeline (ARA 3888, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3888:
+    main: src/main.cr
