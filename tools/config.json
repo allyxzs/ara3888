@@ -1,0 +1,33 @@
+{
+ "n": 3888,
+ "name": "Meeting Wins Diary",
+ "function": "local diary of barriers and wins in accessible meetings with a timeline",
+ "palette": "#bef264",
+ "layout": "rail",
+ "port": 38880,
+ "defaults": [
+  45.0,
+  10.0,
+  17.0,
+  30.0
+ ],
+ "result": [
+  22.22,
+  37.78,
+  1.5,
+  7.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Barriers recorded",
+  "Wins recorded",
+  "Days covered"
+ ],
+ "outputs": [
+  "Barrier share of entries (%)",
+  "Win share of entries (%)",
+  "Entries per day",
+  "Net wins minus barriers"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"20\" width=\"36\" height=\"36\" fill=\"#bef264\"/><rect x=\"62\" y=\"20\" width=\"36\" height=\"36\" fill=\"#bef264\" opacity=\".55\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"36\" fill=\"#bef264\" opacity=\".55\"/><rect x=\"62\" y=\"62\" width=\"36\" height=\"36\" fill=\"#bef264\"/></svg>"
+}
